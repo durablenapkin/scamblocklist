@@ -86,7 +86,6 @@
 ||binomo-brokers.com^
 ||binomo-id.in^
 ||binomo.ai^
-||binomo.app^
 ||binomo.broker^
 ||binomo.com^
 ||binomo.in^
@@ -391,8 +390,8 @@
 ||infosystemsllc.com^
 ||instant-e-app-for-campaign.github.io^
 ||iphone.quiztionnaire.biz^
-||iqcreditcheck.com^
 ||italyworldbaseballclassic.com^
+||iteeus.com^
 ||itseasy.com^
 ||ivisa.com^
 ||j-natural.com^
@@ -872,7 +871,6 @@
 ||wavetshirt.com^
 ||wazofurniture.com^
 ||weathly.com^
-||webvod.pl^
 ||whbinder.com^
 ||wikeb.com^
 ||wintexfashions.com^
