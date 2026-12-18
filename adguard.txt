@@ -32,6 +32,7 @@
 ||air-upfrance.com^
 ||airteltower.com^
 ||airtoff.com^
+||airup-fi.com^
 ||airup-romania.com^
 ||aizipai.cn^
 ||alindflepkaty14.pages.dev^
@@ -417,7 +418,6 @@
 ||kmspi.co^
 ||kmspico-official.org^
 ||kmspico.io^
-||kmspico.ws^
 ||kmspicoofficial.com^
 ||knightmods.com^
 ||kongpixel.com^
@@ -676,7 +676,6 @@
 ||seagulltee.com^
 ||seans24.com.pl^
 ||seasonsofficial.com^
-||securevault.top^
 ||security-meta.pages.app.br^
 ||sedark.com^
 ||selamatpinjam.space^
@@ -871,6 +870,7 @@
 ||wavetshirt.com^
 ||wazofurniture.com^
 ||weathly.com^
+||webvod.pl^
 ||whbinder.com^
 ||wikeb.com^
 ||wintexfashions.com^
