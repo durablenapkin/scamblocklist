@@ -113,7 +113,6 @@
 ||bradcroninnapo82.myshopify.com^
 ||breakshirts.com^
 ||brightonmover.com^
-||bsnltower.com^
 ||bsntowoff.com^
 ||buddhakind.com^
 ||burgershirt.com^
@@ -676,6 +675,7 @@
 ||seagulltee.com^
 ||seans24.com.pl^
 ||seasonsofficial.com^
+||securevault.top^
 ||security-meta.pages.app.br^
 ||sedark.com^
 ||selamatpinjam.space^
