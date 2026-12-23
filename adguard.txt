@@ -322,7 +322,6 @@
 ||goglle.com^
 ||goindiavisa.com^
 ||gossvibe.com^
-||gourmetkitchenhouse.shop^
 ||greatoffersnow.com^
 ||gsport.com^
 ||gtlinfrastructurelimited.com^
@@ -922,6 +921,7 @@
 ||zlibrary.to^
 ||zobaczfilm.com^
 ||zolrqw.palatlaldate.com^
+||𝚋yest𝚊r.com^
 ! Optimized Expressions, thx DandelionSprout
 ||avito.avito.avito.
 .com-id*.info^

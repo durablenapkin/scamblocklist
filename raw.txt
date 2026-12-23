@@ -3663,6 +3663,9 @@
 0.0.0.0 flwzen.com
 0.0.0.0 www.flwzen.com
 0.0.0.0 store.flwzen.com
+0.0.0.0 flyflair-airlines.com
+0.0.0.0 www.flyflair-airlines.com
+0.0.0.0 store.flyflair-airlines.com
 0.0.0.0 fms88.shop
 0.0.0.0 www.fms88.shop
 0.0.0.0 store.fms88.shop
@@ -14949,3 +14952,6 @@
 0.0.0.0 zupdone.com
 0.0.0.0 www.zupdone.com
 0.0.0.0 store.zupdone.com
+0.0.0.0 𝚋yest𝚊r.com
+0.0.0.0 www.𝚋yest𝚊r.com
+0.0.0.0 store.𝚋yest𝚊r.com
