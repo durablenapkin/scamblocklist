@@ -8949,9 +8949,9 @@
 0.0.0.0 puzzlekd.com
 0.0.0.0 www.puzzlekd.com
 0.0.0.0 store.puzzlekd.com
-0.0.0.0 p𝓸𝘳𝘯𝚔𝘢f.net
-0.0.0.0 www.p𝓸𝘳𝘯𝚔𝘢f.net
-0.0.0.0 store.p𝓸𝘳𝘯𝚔𝘢f.net
+0.0.0.0 pornkaf.net
+0.0.0.0 www.pornkaf.net
+0.0.0.0 store.pornkaf.net
 0.0.0.0 q3i5q2r6.stackpathcdn.com
 0.0.0.0 www.q3i5q2r6.stackpathcdn.com
 0.0.0.0 store.q3i5q2r6.stackpathcdn.com
@@ -12183,9 +12183,9 @@
 0.0.0.0 swuso.com
 0.0.0.0 www.swuso.com
 0.0.0.0 store.swuso.com
-0.0.0.0 sykkeltrøye.com
-0.0.0.0 www.sykkeltrøye.com
-0.0.0.0 store.sykkeltrøye.com
+0.0.0.0 xn--sykkeltrye-7cb.com
+0.0.0.0 www.xn--sykkeltrye-7cb.com
+0.0.0.0 store.xn--sykkeltrye-7cb.com
 0.0.0.0 t-post.com
 0.0.0.0 www.t-post.com
 0.0.0.0 store.t-post.com
@@ -14952,6 +14952,6 @@
 0.0.0.0 zupdone.com
 0.0.0.0 www.zupdone.com
 0.0.0.0 store.zupdone.com
-0.0.0.0 𝚋yest𝚊r.com
-0.0.0.0 www.𝚋yest𝚊r.com
-0.0.0.0 store.𝚋yest𝚊r.com
+0.0.0.0 byestar.com
+0.0.0.0 www.byestar.com
+0.0.0.0 store.byestar.com
