@@ -12,6 +12,12 @@
 0.0.0.0 10xuniswap.xyz
 0.0.0.0 www.10xuniswap.xyz
 0.0.0.0 store.10xuniswap.xyz
+0.0.0.0 onlyblooms.ca
+0.0.0.0 www.onlyblooms.ca
+0.0.0.0 store.onlyblooms.ca
+0.0.0.0 sendblooms.ca
+0.0.0.0 www.sendblooms.ca
+0.0.0.0 store.sendblooms.ca
 0.0.0.0 1bmo-reactivemyaccount0.com
 0.0.0.0 www.1bmo-reactivemyaccount0.com
 0.0.0.0 store.1bmo-reactivemyaccount0.com
